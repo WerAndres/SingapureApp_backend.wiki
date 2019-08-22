@@ -1,1 +1,1 @@
-SingapurApp
+SingapureApp
